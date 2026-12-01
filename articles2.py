@@ -1,5 +1,62 @@
 ARTICLES2 = [
 dict(
+ slug="prix-porte-interieure-2026", short="Portes intérieures : prix 2026", product="portes-interieures", img="portes-interieures",
+ title="Prix d'une porte intérieure posée en 2026 | Seuil Normand",
+ h1="Prix d'une porte intérieure en 2026 : bloc-porte, coulissante ou galandage",
+ desc="Combien coûte une porte intérieure posée en 2026 ? Prix par matériau et par type (battante, coulissante, galandage), pose et TVA à 10 %. Guide pour l'Eure.",
+ lead="Changer ses portes intérieures modernise une maison sans gros chantier. Voici les prix relevés en 2026, ce qui fait varier la facture et comment bien préparer votre projet.",
+ body="""
+<h2>Combien coûte une porte intérieure posée ?</h2>
+<p>Pour une porte standard (83 × 204 cm), les comparateurs nationaux relèvent des prix publics TTC, fourniture et pose comprises, de l'ordre de 150 à 1 000 € pour une porte battante classique. Le matériau fait l'essentiel de l'écart :</p>
+<div class="table-scroll"><table class="spec-table">
+<tr><th scope="row">Isoplane (âme alvéolaire, à peindre)</th><td>environ 300 à 550 € posée</td></tr>
+<tr><th scope="row">Postformée</th><td>environ 300 à 600 € posée</td></tr>
+<tr><th scope="row">PVC</th><td>environ 300 à 600 € posée</td></tr>
+<tr><th scope="row">Aluminium</th><td>environ 450 à 700 € posée</td></tr>
+<tr><th scope="row">Bois massif</th><td>environ 450 à 1 000 € posée</td></tr>
+<tr><th scope="row">Verre</th><td>environ 600 à 1 700 € posée</td></tr>
+<tr><th scope="row">Porte à galandage</th><td>environ 1 300 à 1 800 € posée</td></tr>
+<tr><th scope="row">Sur mesure</th><td>environ 1 800 à 3 000 € posée</td></tr>
+</table></div>
+<p>Ces fourchettes comprennent la porte, son cadre, ses accessoires et la pose. Une finition laquée, un vitrage, une serrure à condamnation ou des dimensions hors standard font monter le prix.</p>
+
+<h2>Battante, coulissante ou à galandage ?</h2>
+<ul>
+<li><strong>Porte battante pleine</strong> : la solution la plus économique, souvent entre 150 et 400 € fournie et posée pour un modèle simple. Elle demande de l'espace pour le débattement.</li>
+<li><strong>Porte semi-vitrée</strong> : elle fait entrer la lumière dans un couloir ou une entrée sombre, pour environ 250 à 550 € posée.</li>
+<li><strong>Porte coulissante en applique</strong> : le vantail glisse sur un rail fixé au mur. Elle libère de la place dans une petite pièce, pour environ 350 à 900 € posée.</li>
+<li><strong>Porte à galandage</strong> : le vantail disparaît dans la cloison. C'est la plus discrète, mais elle demande d'intégrer un châssis dans le mur et de reprendre la plâtrerie, d'où un budget plus élevé.</li>
+</ul>
+
+<h2>Bloc-porte ou porte seule ?</h2>
+<p>Si l'huisserie (le cadre fixé dans le mur) est saine, d'aplomb et aux bonnes dimensions, on peut ne changer que le vantail : c'est moins cher et plus rapide. Dans une maison ancienne, où les huisseries sont souvent voilées ou hors standard, le <strong>bloc-porte complet</strong> (porte + cadre + quincaillerie) donne un résultat plus net et des jeux réguliers. C'est fréquent dans les longères et maisons de bourg de l'Eure, où les cloisons n'ont pas toujours l'épaisseur des modèles du commerce.</p>
+
+<h2>Le coût de la pose</h2>
+<p>La pose seule d'une porte intérieure standard se situe le plus souvent entre 60 et 200 € par porte, démontage de l'ancienne porte compris. Comptez davantage pour une porte coulissante ou à galandage. Un menuisier pose une porte battante en quelques heures ; plusieurs portes changées le même jour reviennent moins cher à l'unité.</p>
+<p>Si vous devez élargir une ouverture dans un mur porteur, le budget change d'échelle : il faut une étude et des travaux de maçonnerie, avant même de parler de menuiserie.</p>
+
+<h2>Quelle TVA pour des portes intérieures ?</h2>
+<p>Dans un logement achevé depuis plus de deux ans, les travaux d'amélioration et d'entretien réalisés par une entreprise bénéficient en général de la <strong>TVA à 10 %</strong>, et l'administration fiscale range les portes parmi les systèmes d'ouverture concernés. Deux précisions utiles :</p>
+<ul>
+<li>Le taux réduit ne s'applique qu'à ce que l'entreprise fournit et facture. Si vous achetez vous-même les portes, elles restent à 20 % et seule la pose bénéficie du taux réduit.</li>
+<li>Depuis le 1er mars 2025, plus besoin d'attestation : vous certifiez simplement, par une mention sur le devis ou la facture, que les conditions du taux réduit sont remplies.</li>
+</ul>
+<p>Les portes intérieures n'ouvrent pas droit à la TVA à 5,5 % ni aux aides à la rénovation énergétique, réservées par exemple à une <a href="prix-porte-entree-2026.html">porte d'entrée isolante</a> donnant sur l'extérieur.</p>
+
+<h2>Préparer votre demande de devis</h2>
+<ul>
+<li>Comptez les portes pièce par pièce et notez la largeur de passage, la hauteur et l'épaisseur de cloison.</li>
+<li>Indiquez le sens d'ouverture (poussant gauche ou droit) et si l'huisserie est à garder ou à changer.</li>
+<li>Précisez la finition souhaitée : à peindre, laquée ou plaquée bois, pleine ou vitrée.</li>
+</ul>
+<p>Pour voir les modèles que nous chiffrons, consultez notre page <a href="portes-interieures.html">portes intérieures</a>.</p>
+""",
+ sources=[("Prix-Pose : prix d'une porte intérieure (prix publics TTC, 83 × 204 cm)", "https://www.prix-pose.com/porte-interieure"),
+          ("MesDépanneurs : prix de pose d'une porte intérieure (mis à jour le 30/12/2025)", "https://www.mesdepanneurs.fr/blog/prix-pose-porte-interieure"),
+          ("Ootravaux : prix du remplacement d'une porte intérieure (avril 2026)", "https://www.ootravaux.fr/construction-renovation/menuiserie/porte-interieure/prix-remplacement-porte-interieure.html"),
+          ("impots.gouv.fr : quel taux de TVA pour les travaux dans les logements (modifié le 14/10/2026)", "https://www.impots.gouv.fr/professionnel/questions/quel-taux-de-tva-appliquer-pour-les-travaux-realises-dans-les-logements")],
+ date="2026-12-01"),
+dict(
  slug="prix-volet-roulant-2026", short="Volets roulants : prix 2026", product="volets", img="volets",
  title="Prix d'un volet roulant électrique posé en 2026 | Seuil Normand",
  h1="Prix d'un volet roulant en 2026 : électrique, solaire, PVC ou alu",
